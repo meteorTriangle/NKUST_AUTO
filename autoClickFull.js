@@ -42,7 +42,7 @@ h1.onload = cdgf;
 
 function cdgf(){
     var ddcv = h1.contentDocument.getElementsByClassName("pull-right-container");
-    var ab = [...document.querySelectorAll('a')].find(e => e.innerText?.trim().includes('期末問卷填寫'));
+    var ab = [...h1.contentDocument.querySelectorAll('a')].find(e => e.innerText?.trim().includes('期末問卷填寫'));
     ab.click();
     h1.onload = cdf;
 }
