@@ -15,7 +15,8 @@ h1.setAttribute("width", 1000);
 
 function cdf(){
     var ccgh = h1.contentDocument.getElementById("excollect");
-    ccgh.click();
+    var asc = [...h1.contentDocument.querySelectorAll('button')].find(e => e.innerText?.trim().includes('填寫問卷(Start)'));
+    asc.click();
     h1.onload = ccaa;
 }
 
